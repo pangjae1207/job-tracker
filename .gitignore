@@ -1,0 +1,17 @@
+# 비밀 정보
+.env
+
+# 로컬 데이터 (수집한 공고, 점수)
+*.db
+*.db-journal
+
+# 의존성 / 빌드
+web/node_modules/
+web/dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 개인 도구 설정
+.claude/
